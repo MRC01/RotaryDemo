@@ -18,6 +18,9 @@ So it seems correct.
 The rotary engine animation was a challenging math exercise
 to get the shapes, the way they fit together and move.
 
+The animation runs off the system clock,
+should it should run at the same speed on any system regardless of its CPU clock speed.
+
 To compile this you need the JDK (not just the JRE).
 Any version of JDK 1.8 or later should work.
 
