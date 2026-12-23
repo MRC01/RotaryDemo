@@ -7,10 +7,7 @@
 package RotaryDemo;
 
 import java.awt.*;
-import java.awt.event.*;
 import javax.swing.*;
-import javax.swing.text.*;
-import javax.swing.event.*;
 
 /**
   * This is JPanel that contains the drawing.

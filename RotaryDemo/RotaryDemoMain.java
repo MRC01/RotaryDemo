@@ -6,12 +6,7 @@
 
 package RotaryDemo;
 
-import java.awt.*;
-import java.awt.event.*;
 import javax.swing.*;
-import javax.swing.text.*;
-import javax.swing.event.*;
-import java.lang.System.*;
 
 /**
   * RotaryDemoMain: main entry point class.

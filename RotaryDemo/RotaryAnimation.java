@@ -6,7 +6,6 @@
 package RotaryDemo;
 
 import java.awt.*;
-import java.awt.event.*;
 
 /**
   * This class handles the rotary engine:
